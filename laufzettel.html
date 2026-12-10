@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+
+<html lang="de"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>Interaktiver Laufzettel · Physik praktisch</title><link href="assets/css/style.css" rel="stylesheet"/></head><body>
+<header class="site-header"><div class="wrap brand"><a href="index.html">Physik praktisch<small>Interaktiver Laufzettel</small></a><nav class="topnav"><a href="index.html">Übersicht</a><a href="#pflicht">Pflicht</a><a href="#wahl">Wahl</a></nav></div></header>
+<main class="wrap"><section class="hero"><div class="eyebrow">Euer Arbeitsstand</div><h1>Interaktiver Laufzettel</h1><p class="lead">Bearbeitet im Verlauf der Praxisphase die drei Pflichtstationen. Die Reihenfolge ist frei: Ist eine Pflichtstation belegt, wechselt zunächst zu einer anderen Pflicht- oder Wahlstation. Markierungen und Notizen werden nur lokal in diesem Browser gespeichert.</p><div class="progress-legend"><span><span class="legend-dot required"></span>3 Pflichtstationen</span><span><span class="legend-dot choice"></span>Wahlstationen nach Interesse und verfügbarer Zeit</span></div><div aria-label="Fortschritt" class="dual-progress"><div class="progress-part" title="Pflichtstationen"><div class="progress-required"></div></div><div class="progress-part" title="Wahlstationen"><div class="progress-choice"></div></div></div><div class="progress-text"></div><p><strong id="required-status"></strong></p><div class="actions"><a class="button secondary" href="index.html#arbeitsweise">Arbeitsweise nachlesen →</a><button class="button secondary" id="reset" type="button">Markierungen zurücksetzen</button></div></section>
+<section class="section-required" id="pflicht"><h2>Pflichtstationen</h2><p class="muted">Diese drei Stationen gehören zum Pflichtkern. Ist eine davon belegt, arbeitet zunächst an einer anderen Station weiter.</p><div class="checklist">
+<label class="checkitem"><input data-station-check="" data-type="required" type="checkbox" value="p1"/><span class="station-info"><span class="station-code">P1 · Pflicht</span><span class="station-title">Elektrisch messen</span><span class="station-sub">Stromstärke und Spannung in zwei Schaltungsformen</span></span><a class="station-open" href="stationen/p1-elektrizitaet.html">Station öffnen →</a><details class="journal" style="grid-column:1/-1"><summary>Persönliches Praxisprotokoll zu dieser Station</summary><div>
+<div class="field"><label>Bearbeitet mit</label><input data-journal="p1-with" placeholder="Namen / Gruppe" type="text"/></div>
+<div class="field"><label>Das war für mich neu oder ungewohnt</label><textarea data-journal="p1-new" placeholder="z. B. Gerät, Aufbau, Beobachtung …"></textarea></div>
+<div class="field"><span class="field-title">Wo brauchten wir Hilfe?</span><div class="choices">
+<label><input data-journal="p1-help" type="checkbox" value="Material finden"/> Material finden</label>
+<label><input data-journal="p1-help" type="checkbox" value="Gerät bedienen"/> Gerät bedienen</label>
+<label><input data-journal="p1-help" type="checkbox" value="Versuchsaufbau"/> Versuchsaufbau</label>
+<label><input data-journal="p1-help" type="checkbox" value="Beobachtung / Messung"/> Beobachtung / Messung</label>
+<label><input data-journal="p1-help" type="checkbox" value="fachliche Erklärung"/> fachliche Erklärung</label>
+</div></div>
+<div class="field"><label>Darauf würde ich im Unterricht achten</label><textarea data-journal="p1-class"></textarea></div>
+<div class="field"><label>Das möchte ich mir merken</label><textarea data-journal="p1-remember"></textarea></div>
+<div class="field"><label>So würde ich den Versuch mit Lernenden einsetzen</label><select data-journal="p1-use"><option value="">Bitte wählen …</option><option>so ähnlich durchführen</option><option>stärker anleiten</option><option>eher demonstrieren</option><option>durch Simulation / anderes Experiment ergänzen</option><option>noch nicht selbst einsetzen</option></select></div>
+</div></details></label>
+<label class="checkitem"><input data-station-check="" data-type="required" type="checkbox" value="p2"/><span class="station-info"><span class="station-code">P2 · Pflicht</span><span class="station-title">Das schwere Regal</span><span class="station-sub">Haft- und Gleitreibung untersuchen</span></span><a class="station-open" href="stationen/p2-reibung.html">Station öffnen →</a><details class="journal" style="grid-column:1/-1"><summary>Persönliches Praxisprotokoll zu dieser Station</summary><div>
+<div class="field"><label>Bearbeitet mit</label><input data-journal="p2-with" placeholder="Namen / Gruppe" type="text"/></div>
+<div class="field"><label>Das war für mich neu oder ungewohnt</label><textarea data-journal="p2-new" placeholder="z. B. Gerät, Aufbau, Beobachtung …"></textarea></div>
+<div class="field"><span class="field-title">Wo brauchten wir Hilfe?</span><div class="choices">
+<label><input data-journal="p2-help" type="checkbox" value="Material finden"/> Material finden</label>
+<label><input data-journal="p2-help" type="checkbox" value="Gerät bedienen"/> Gerät bedienen</label>
+<label><input data-journal="p2-help" type="checkbox" value="Versuchsaufbau"/> Versuchsaufbau</label>
+<label><input data-journal="p2-help" type="checkbox" value="Beobachtung / Messung"/> Beobachtung / Messung</label>
+<label><input data-journal="p2-help" type="checkbox" value="fachliche Erklärung"/> fachliche Erklärung</label>
+</div></div>
+<div class="field"><label>Darauf würde ich im Unterricht achten</label><textarea data-journal="p2-class"></textarea></div>
+<div class="field"><label>Das möchte ich mir merken</label><textarea data-journal="p2-remember"></textarea></div>
+<div class="field"><label>So würde ich den Versuch mit Lernenden einsetzen</label><select data-journal="p2-use"><option value="">Bitte wählen …</option><option>so ähnlich durchführen</option><option>stärker anleiten</option><option>eher demonstrieren</option><option>durch Simulation / anderes Experiment ergänzen</option><option>noch nicht selbst einsetzen</option></select></div>
+</div></details></label>
+<label class="checkitem"><input data-station-check="" data-type="required" type="checkbox" value="p3"/><span class="station-info"><span class="station-code">P3 · Pflicht</span><span class="station-title">Wie schnell fährt das Auto?</span><span class="station-sub">Geschwindigkeit experimentell bestimmen</span></span><a class="station-open" href="stationen/p3-geschwindigkeit.html">Station öffnen →</a><details class="journal" style="grid-column:1/-1"><summary>Persönliches Praxisprotokoll zu dieser Station</summary><div>
+<div class="field"><label>Bearbeitet mit</label><input data-journal="p3-with" placeholder="Namen / Gruppe" type="text"/></div>
+<div class="field"><label>Das war für mich neu oder ungewohnt</label><textarea data-journal="p3-new" placeholder="z. B. Gerät, Aufbau, Beobachtung …"></textarea></div>
+<div class="field"><span class="field-title">Wo brauchten wir Hilfe?</span><div class="choices">
+<label><input data-journal="p3-help" type="checkbox" value="Material finden"/> Material finden</label>
+<label><input data-journal="p3-help" type="checkbox" value="Gerät bedienen"/> Gerät bedienen</label>
+<label><input data-journal="p3-help" type="checkbox" value="Versuchsaufbau"/> Versuchsaufbau</label>
+<label><input data-journal="p3-help" type="checkbox" value="Beobachtung / Messung"/> Beobachtung / Messung</label>
+<label><input data-journal="p3-help" type="checkbox" value="fachliche Erklärung"/> fachliche Erklärung</label>
+</div></div>
+<div class="field"><label>Darauf würde ich im Unterricht achten</label><textarea data-journal="p3-class"></textarea></div>
+<div class="field"><label>Das möchte ich mir merken</label><textarea data-journal="p3-remember"></textarea></div>
+<div class="field"><label>So würde ich den Versuch mit Lernenden einsetzen</label><select data-journal="p3-use"><option value="">Bitte wählen …</option><option>so ähnlich durchführen</option><option>stärker anleiten</option><option>eher demonstrieren</option><option>durch Simulation / anderes Experiment ergänzen</option><option>noch nicht selbst einsetzen</option></select></div>
+</div></details></label>
+</div></section>
+<section class="section-choice" id="wahl"><h2>Wahlstationen</h2><p class="muted">Es ist ausdrücklich nicht das Ziel, alle Wahlstationen zu schaffen.</p><div class="checklist">
+<label class="checkitem"><input data-station-check="" data-type="choice" type="checkbox" value="w1"/><span class="station-info"><span class="station-code">W1 · Wahl</span><span class="station-title">Wird die Murmel schneller?</span><span class="station-sub">Beschleunigung qualitativ untersuchen</span></span><a class="station-open" href="stationen/w1-murmel.html">Station öffnen →</a><details class="journal" style="grid-column:1/-1"><summary>Persönliches Praxisprotokoll zu dieser Station</summary><div>
+<div class="field"><label>Bearbeitet mit</label><input data-journal="w1-with" placeholder="Namen / Gruppe" type="text"/></div>
+<div class="field"><label>Das war für mich neu oder ungewohnt</label><textarea data-journal="w1-new" placeholder="z. B. Gerät, Aufbau, Beobachtung …"></textarea></div>
+<div class="field"><span class="field-title">Wo brauchten wir Hilfe?</span><div class="choices">
+<label><input data-journal="w1-help" type="checkbox" value="Material finden"/> Material finden</label>
+<label><input data-journal="w1-help" type="checkbox" value="Gerät bedienen"/> Gerät bedienen</label>
+<label><input data-journal="w1-help" type="checkbox" value="Versuchsaufbau"/> Versuchsaufbau</label>
+<label><input data-journal="w1-help" type="checkbox" value="Beobachtung / Messung"/> Beobachtung / Messung</label>
+<label><input data-journal="w1-help" type="checkbox" value="fachliche Erklärung"/> fachliche Erklärung</label>
+</div></div>
+<div class="field"><label>Darauf würde ich im Unterricht achten</label><textarea data-journal="w1-class"></textarea></div>
+<div class="field"><label>Das möchte ich mir merken</label><textarea data-journal="w1-remember"></textarea></div>
+<div class="field"><label>So würde ich den Versuch mit Lernenden einsetzen</label><select data-journal="w1-use"><option value="">Bitte wählen …</option><option>so ähnlich durchführen</option><option>stärker anleiten</option><option>eher demonstrieren</option><option>durch Simulation / anderes Experiment ergänzen</option><option>noch nicht selbst einsetzen</option></select></div>
+</div></details></label>
+<label class="checkitem"><input data-station-check="" data-type="choice" type="checkbox" value="w2"/><span class="station-info"><span class="station-code">W2 · Wahl</span><span class="station-title">Elektrizität und Magnetismus</span><span class="station-sub">Auf den Spuren von Oersted</span></span><a class="station-open" href="stationen/w2-oersted.html">Station öffnen →</a><details class="journal" style="grid-column:1/-1"><summary>Persönliches Praxisprotokoll zu dieser Station</summary><div>
+<div class="field"><label>Bearbeitet mit</label><input data-journal="w2-with" placeholder="Namen / Gruppe" type="text"/></div>
+<div class="field"><label>Das war für mich neu oder ungewohnt</label><textarea data-journal="w2-new" placeholder="z. B. Gerät, Aufbau, Beobachtung …"></textarea></div>
+<div class="field"><span class="field-title">Wo brauchten wir Hilfe?</span><div class="choices">
+<label><input data-journal="w2-help" type="checkbox" value="Material finden"/> Material finden</label>
+<label><input data-journal="w2-help" type="checkbox" value="Gerät bedienen"/> Gerät bedienen</label>
+<label><input data-journal="w2-help" type="checkbox" value="Versuchsaufbau"/> Versuchsaufbau</label>
+<label><input data-journal="w2-help" type="checkbox" value="Beobachtung / Messung"/> Beobachtung / Messung</label>
+<label><input data-journal="w2-help" type="checkbox" value="fachliche Erklärung"/> fachliche Erklärung</label>
+</div></div>
+<div class="field"><label>Darauf würde ich im Unterricht achten</label><textarea data-journal="w2-class"></textarea></div>
+<div class="field"><label>Das möchte ich mir merken</label><textarea data-journal="w2-remember"></textarea></div>
+<div class="field"><label>So würde ich den Versuch mit Lernenden einsetzen</label><select data-journal="w2-use"><option value="">Bitte wählen …</option><option>so ähnlich durchführen</option><option>stärker anleiten</option><option>eher demonstrieren</option><option>durch Simulation / anderes Experiment ergänzen</option><option>noch nicht selbst einsetzen</option></select></div>
+</div></details></label>
+<label class="checkitem"><input data-station-check="" data-type="choice" type="checkbox" value="w3"/><span class="station-info"><span class="station-code">W3 · Wahl</span><span class="station-title">Wohin geht das Licht?</span><span class="station-sub">Brechung und Totalreflexion</span></span><a class="station-open" href="stationen/w3-brechung.html">Station öffnen →</a><details class="journal" style="grid-column:1/-1"><summary>Persönliches Praxisprotokoll zu dieser Station</summary><div>
+<div class="field"><label>Bearbeitet mit</label><input data-journal="w3-with" placeholder="Namen / Gruppe" type="text"/></div>
+<div class="field"><label>Das war für mich neu oder ungewohnt</label><textarea data-journal="w3-new" placeholder="z. B. Gerät, Aufbau, Beobachtung …"></textarea></div>
+<div class="field"><span class="field-title">Wo brauchten wir Hilfe?</span><div class="choices">
+<label><input data-journal="w3-help" type="checkbox" value="Material finden"/> Material finden</label>
+<label><input data-journal="w3-help" type="checkbox" value="Gerät bedienen"/> Gerät bedienen</label>
+<label><input data-journal="w3-help" type="checkbox" value="Versuchsaufbau"/> Versuchsaufbau</label>
+<label><input data-journal="w3-help" type="checkbox" value="Beobachtung / Messung"/> Beobachtung / Messung</label>
+<label><input data-journal="w3-help" type="checkbox" value="fachliche Erklärung"/> fachliche Erklärung</label>
+</div></div>
+<div class="field"><label>Darauf würde ich im Unterricht achten</label><textarea data-journal="w3-class"></textarea></div>
+<div class="field"><label>Das möchte ich mir merken</label><textarea data-journal="w3-remember"></textarea></div>
+<div class="field"><label>So würde ich den Versuch mit Lernenden einsetzen</label><select data-journal="w3-use"><option value="">Bitte wählen …</option><option>so ähnlich durchführen</option><option>stärker anleiten</option><option>eher demonstrieren</option><option>durch Simulation / anderes Experiment ergänzen</option><option>noch nicht selbst einsetzen</option></select></div>
+</div></details></label>
+<label class="checkitem"><input data-station-check="" data-type="choice" type="checkbox" value="w4"/><span class="station-info"><span class="station-code">W4 · Wahl</span><span class="station-title">Wann entsteht ein Bild?</span><span class="station-sub">Linsenabbildung untersuchen</span></span><a class="station-open" href="stationen/w4-linsen.html">Station öffnen →</a><details class="journal" style="grid-column:1/-1"><summary>Persönliches Praxisprotokoll zu dieser Station</summary><div>
+<div class="field"><label>Bearbeitet mit</label><input data-journal="w4-with" placeholder="Namen / Gruppe" type="text"/></div>
+<div class="field"><label>Das war für mich neu oder ungewohnt</label><textarea data-journal="w4-new" placeholder="z. B. Gerät, Aufbau, Beobachtung …"></textarea></div>
+<div class="field"><span class="field-title">Wo brauchten wir Hilfe?</span><div class="choices">
+<label><input data-journal="w4-help" type="checkbox" value="Material finden"/> Material finden</label>
+<label><input data-journal="w4-help" type="checkbox" value="Gerät bedienen"/> Gerät bedienen</label>
+<label><input data-journal="w4-help" type="checkbox" value="Versuchsaufbau"/> Versuchsaufbau</label>
+<label><input data-journal="w4-help" type="checkbox" value="Beobachtung / Messung"/> Beobachtung / Messung</label>
+<label><input data-journal="w4-help" type="checkbox" value="fachliche Erklärung"/> fachliche Erklärung</label>
+</div></div>
+<div class="field"><label>Darauf würde ich im Unterricht achten</label><textarea data-journal="w4-class"></textarea></div>
+<div class="field"><label>Das möchte ich mir merken</label><textarea data-journal="w4-remember"></textarea></div>
+<div class="field"><label>So würde ich den Versuch mit Lernenden einsetzen</label><select data-journal="w4-use"><option value="">Bitte wählen …</option><option>so ähnlich durchführen</option><option>stärker anleiten</option><option>eher demonstrieren</option><option>durch Simulation / anderes Experiment ergänzen</option><option>noch nicht selbst einsetzen</option></select></div>
+</div></details></label>
+<label class="checkitem"><input data-station-check="" data-type="choice" type="checkbox" value="w5"/><span class="station-info"><span class="station-code">W5 · Wahl</span><span class="station-title">Warum biegt sich das?</span><span class="station-sub">Bimetall untersuchen und erklären</span></span><a class="station-open" href="stationen/w5-bimetall.html">Station öffnen →</a><details class="journal" style="grid-column:1/-1"><summary>Persönliches Praxisprotokoll zu dieser Station</summary><div>
+<div class="field"><label>Bearbeitet mit</label><input data-journal="w5-with" placeholder="Namen / Gruppe" type="text"/></div>
+<div class="field"><label>Das war für mich neu oder ungewohnt</label><textarea data-journal="w5-new" placeholder="z. B. Gerät, Aufbau, Beobachtung …"></textarea></div>
+<div class="field"><span class="field-title">Wo brauchten wir Hilfe?</span><div class="choices">
+<label><input data-journal="w5-help" type="checkbox" value="Material finden"/> Material finden</label>
+<label><input data-journal="w5-help" type="checkbox" value="Gerät bedienen"/> Gerät bedienen</label>
+<label><input data-journal="w5-help" type="checkbox" value="Versuchsaufbau"/> Versuchsaufbau</label>
+<label><input data-journal="w5-help" type="checkbox" value="Beobachtung / Messung"/> Beobachtung / Messung</label>
+<label><input data-journal="w5-help" type="checkbox" value="fachliche Erklärung"/> fachliche Erklärung</label>
+</div></div>
+<div class="field"><label>Darauf würde ich im Unterricht achten</label><textarea data-journal="w5-class"></textarea></div>
+<div class="field"><label>Das möchte ich mir merken</label><textarea data-journal="w5-remember"></textarea></div>
+<div class="field"><label>So würde ich den Versuch mit Lernenden einsetzen</label><select data-journal="w5-use"><option value="">Bitte wählen …</option><option>so ähnlich durchführen</option><option>stärker anleiten</option><option>eher demonstrieren</option><option>durch Simulation / anderes Experiment ergänzen</option><option>noch nicht selbst einsetzen</option></select></div>
+</div></details></label>
+<label class="checkitem"><input data-station-check="" data-type="choice" type="checkbox" value="w6"/><span class="station-info"><span class="station-code">W6 · Wahl</span><span class="station-title">Baut dieses Bild nach</span><span class="station-sub">Farbige Schatten erzeugen</span></span><a class="station-open" href="stationen/w6-schatten.html">Station öffnen →</a><details class="journal" style="grid-column:1/-1"><summary>Persönliches Praxisprotokoll zu dieser Station</summary><div>
+<div class="field"><label>Bearbeitet mit</label><input data-journal="w6-with" placeholder="Namen / Gruppe" type="text"/></div>
+<div class="field"><label>Das war für mich neu oder ungewohnt</label><textarea data-journal="w6-new" placeholder="z. B. Gerät, Aufbau, Beobachtung …"></textarea></div>
+<div class="field"><span class="field-title">Wo brauchten wir Hilfe?</span><div class="choices">
+<label><input data-journal="w6-help" type="checkbox" value="Material finden"/> Material finden</label>
+<label><input data-journal="w6-help" type="checkbox" value="Gerät bedienen"/> Gerät bedienen</label>
+<label><input data-journal="w6-help" type="checkbox" value="Versuchsaufbau"/> Versuchsaufbau</label>
+<label><input data-journal="w6-help" type="checkbox" value="Beobachtung / Messung"/> Beobachtung / Messung</label>
+<label><input data-journal="w6-help" type="checkbox" value="fachliche Erklärung"/> fachliche Erklärung</label>
+</div></div>
+<div class="field"><label>Darauf würde ich im Unterricht achten</label><textarea data-journal="w6-class"></textarea></div>
+<div class="field"><label>Das möchte ich mir merken</label><textarea data-journal="w6-remember"></textarea></div>
+<div class="field"><label>So würde ich den Versuch mit Lernenden einsetzen</label><select data-journal="w6-use"><option value="">Bitte wählen …</option><option>so ähnlich durchführen</option><option>stärker anleiten</option><option>eher demonstrieren</option><option>durch Simulation / anderes Experiment ergänzen</option><option>noch nicht selbst einsetzen</option></select></div>
+</div></details></label>
+</div></section>
+<section id="abschluss"><h2>Nach der Praxisphase</h2><div class="reflection-grid"><div class="card"><div class="field"><label>Welches Experiment traue ich mir jetzt eher zu als vorher?</label><textarea data-journal="final-confidence"></textarea></div></div><div class="card"><div class="field"><label>Bei welchem Gerät oder Aufbau möchte ich noch sicherer werden?</label><textarea data-journal="final-more"></textarea></div></div><div class="card"><div class="field"><label>Welche Idee möchte ich an meiner Schule ausprobieren?</label><textarea data-journal="final-try"></textarea></div></div></div><div class="actions"><button class="button green" id="make-summary" type="button">Textzusammenfassung erstellen</button><button class="button secondary" id="copy-summary" type="button">Zusammenfassung kopieren</button><button class="button secondary" onclick="window.print()" type="button">Drucken / als PDF sichern</button></div><p class="save-state" id="save-state">Einträge werden automatisch lokal gespeichert.</p><pre class="summary-output" id="summary-output">Hier erscheint auf Wunsch eine kompakte Zusammenfassung deiner Einträge.</pre></section><section class="card feedback-card" id="feedback" style="border-left:7px solid #57a66a"><div class="eyebrow">Persönliche Rückmeldung</div><h2>💬 Noch 2 Minuten für mich?</h2><p>Ich entwickle diesen Physik-Praxisteil weiter und würde gern wissen, was euch heute geholfen hat und was ich verändern sollte.</p><p><strong>Eine kurze, ehrliche Rückmeldung hilft mir mehr als eine ausführliche Bewertung.</strong></p><div class="actions"><a class="button green" href="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=DQSIkWdsW0yxEjajBLZtrQAAAAAAAAAAAAN__siX605UMEFQSDlMTjM2WE5DNUMyVVk4NkNZRU9ZTS4u" target="_blank" rel="noopener noreferrer">Arne Rückmeldung geben →</a></div><p class="small" style="margin-top:16px"><strong>🔒 Datenschutz:</strong> Dein persönliches Praxisprotokoll bleibt ausschließlich auf diesem Gerät und wird nicht übertragen. Das Feedback wird getrennt davon über Microsoft Forms übermittelt. Im Formular frage ich nicht nach deinem Namen. Bitte schreibe auch in das freie Textfeld keine personenbezogenen Angaben, wenn du anonym bleiben möchtest.</p></section><section class="service-pack"><span class="tag">Für später mitnehmen</span><h2>Für euren weiteren Physikunterricht</h2><div class="grid"><div><h3>Handwerkzeug Physik</h3><p>Die kompakte Handreichung bleibt als Nachschlagewerk verfügbar: Sicherheit, Experimentieren, Messen, Modelle, Schülervorstellungen und die Frage, warum Physik bedeutsam ist.</p><p class="muted">Direkter Link folgt beim Zusammenführen der Angebote.</p></div><div><h3>Physik praktisch</h3><p>Die Stationsseiten mit Hilfen, fachlichen Auflösungen, Modellvorstellungen und weiterführenden Links bleiben online zugänglich.</p><a href="index.html#stationen">Stationsübersicht öffnen →</a></div><div><h3>Mein Praxisprotokoll</h3><p>Eure persönlichen Einträge könnt ihr als Text zusammenfassen, kopieren oder über die Druckfunktion als PDF sichern.</p><a href="#abschluss">Praxisprotokoll sichern ↑</a></div></div></section><section><div class="note green"><strong>Für Physikexpert:innen:</strong> Helft durch Rückfragen und Hinweise. Ziel ist, dass die jeweilige Gruppe den Aufbau und die Erklärung selbst entwickelt.</div></section>
+</main><footer class="footer"><div class="wrap">Der Bearbeitungsstand bleibt auf diesem Gerät und wird nicht übertragen.</div></footer><script src="assets/js/laufzettel.js"></script></body></html>
